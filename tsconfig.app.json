@@ -5,7 +5,11 @@
     "useDefineForClassFields": true,
     "lib": ["ES2022", "DOM", "DOM.Iterable"],
     "module": "ESNext",
-    "types": ["vite/client"],
+    "types": [
+      "vite/client",
+      "vitest/globals" // enables all Vitest global APIs (test, it, expect, describe, etc.) so TypeScript and the linter can recognize them
+    ],
+
     "skipLibCheck": true,
 
     /* Bundler mode */

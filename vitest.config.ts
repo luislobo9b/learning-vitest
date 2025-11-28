@@ -5,6 +5,7 @@ export default mergeConfig(
   viteConfig,
   defineConfig({
     test: {
+      globals: true, // enables all vitest global APIs (test, it, expect, describe, etc.) without requiring manual imports
       environment: "happy-dom", // node: Node.js runtime; jsdom: browser-like DOM; happy-dom: fast, lightweight DOM simulation
       include: ["src/**/*.test.ts"],
     },
